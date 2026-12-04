@@ -165,6 +165,10 @@ subsidiaries.
 Any trademark, service mark, trade name, or other intellectual property rights used in this project
 are owned by the respective owners.
 
+## Privacy
+MuziiNap doesn't have any tracker or third-party server for collecting user data, only one key use your listening history record for giving better recommendations.<br>
+View full: [Privacy Policy](https://muziinap-site.vercel.app/pages/privacy.html) and [Terms of Use](https://muziinap-site.vercel.app/pages/terms.html)
+
 ## Credits and Thankyou💗
 **1. External Services & APIs**
 - [YouTube](https://www.youtube.com/): Provides music videos, streaming sources and video metadata.
