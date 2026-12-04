@@ -133,7 +133,7 @@ Built for music lovers who believe that music isn't just something you listen to
   <img src="https://raw.githubusercontent.com/squiraldot/MuziiNap-Official/refs/heads/main/assets/advanced_dsp_equalizer.jpg" width="200" />
 </p>
 <p float="left">
-  <img src="https://raw.githubusercontent.com/squiraldot/MuziiNap-Official/refs/heads/main/assets/android_device_home_screen_lyrics.gif" alt="Android Device Home Screen Lyrics GIF" width="200" />
+  <img src="https://raw.githubusercontent.com/squiraldot/MuziiNap-Official/refs/heads/main/assets/android_device_home_screen_lyrics.gif" alt="Android Device Home Screen Lyrics GIF" width="200" >
 </p>
 
 <h2><img src="https://cdn.simpleicons.org/quicktime/Blue" height="15"> Quick Tips!</h2>
