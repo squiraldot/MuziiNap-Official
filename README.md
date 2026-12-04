@@ -73,9 +73,10 @@ A Long Description here of MuziiNap where we share all details of MuziiNap
 
 ### Downloads & Offline Listening
 - **Music Downloads:** Download individual songs or complete playlists, track progress and cancel downloads.
-<!--- **Custom Download Location:** Choose where downloaded music is stored. -->
 - **Offline Music:** Play downloaded songs without an internet connection.
 - **Download Management:** View, remove and manage downloaded songs and cached music.
+- **Export Music:** Export your all downloaded music in LocalStorage.
+- **Custom Export Location:** Choose where downloaded music is exported.
 
 ### Lyrics
 - **Automatic Lyrics:** Find lyrics for the currently playing song.
@@ -87,7 +88,7 @@ A Long Description here of MuziiNap where we share all details of MuziiNap
 - **Home-Screen Lyrics Widget:** See previous, current and next lyrics from your Android home screen.
 
 ### Equalizer & Sound Effects
-- **Graphic Equalizer:** Adjust sound using a 10-band equalizer.
+- **Graphic Equalizer:** Adjust sound using a 12-band equalizer.
 - **Parametric Equalizer:** Fine-tune frequency bands, gain and Q-factor.
 - **Sound Effects:** Customize your listening experience with Bass Boost, Dynamic Bass, Loudness, Compressor, Limiter, Stereo, Surround and MuziiNap SoundFX.
 - **AutoEQ Profiles:** Browse and apply available AutoEQ profiles.
@@ -109,21 +110,11 @@ A Long Description here of MuziiNap where we share all details of MuziiNap
 - **Sleep Timer:** Set a timer to stop playback, check the remaining time, add extra minutes or cancel it.
 - **End-of-Song Timer:** Choose to stop playback after the current song finishes.
 
-### Personalization & Settings
-- **Themes:** Choose Dynamic, Dark, Light or System theme.
-- **App Language:** Change the app language where translations are available.
-- **Content Language:** Choose your preferred language for music discovery content.
-- **Player Preferences:** Select your preferred player style and customize player behavior.
-- **Navigation & Interface:** Customize available navigation and interface preferences.
-- **Download Preferences:** Configure download location, format and automatic download options.
-- **Playback Preferences:** Adjust background playback, playback restoration and other listening settings.
-- **Cache & Maintenance:** Manage cached content and clear the image cache.
-
 ### Android & Support
 - **Android Auto:** Use MuziiNap with Android Auto where supported.
 - **Media Notifications:** Control music playback from Android's media notification.
 - **Support MuziiNap:** Access the donation screen and view the community supporters list.
-- **App Updates:** Check for available app updates and view release information.
+- **App Updates/Info:** Check for available app updates and app info.
 
 > **Note:** Feature availability may vary by app version, account, device and supported region.
 
