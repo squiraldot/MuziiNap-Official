@@ -23,9 +23,9 @@ ___
 
 <br>
 
-<img src="https://github.com/squiraldot/MuziiNap-Official/blob/main/asset/20260624_145709.png" alt="MuziiNap">
+<img src="https://raw.githubusercontent.com/squiraldot/MuziiNap-Official/refs/heads/main/assets/file_000000003fb48208a13782d57c5617d7.png" alt="MuziiNap">
 
-<h1><img src="https://raw.githubusercontent.com/squiraldot/MuziiNap-Official/refs/heads/main/asset/20260717_182631.png" height="25"> MuziiNap</h1>  
+<h1><img src="https://raw.githubusercontent.com/squiraldot/MuziiNap-Official/refs/heads/main/assets/muziinap_logo.png" height="25"> MuziiNap</h1>  
 A Long Description here of MuziiNap where we share all details of MuziiNap
 <br><br>
 
