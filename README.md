@@ -146,3 +146,55 @@ subsidiaries.
 
 Any trademark, service mark, trade name, or other intellectual property rights used in this project
 are owned by the respective owners.
+
+## Credits and Thankyou💗
+**1. External Services & APIs**
+- [YouTube](https://www.youtube.com/): Provides music videos, streaming sources and video metadata.
+- [YouTube Music](https://music.youtube.com/): Provides music discovery, song metadata, playlists and streaming-related sources.
+- [Piped](https://github.com/TeamPiped/Piped): Provides alternative YouTube video streaming and metadata API infrastructure.
+- [LRCLIB](https://lrclib.net/): Provides synchronized and plain song lyrics through its public API.
+- [NetEase Cloud Music](https://music.163.com/): Provides music search results and lyrics-related data.
+
+**2. YouTube Extraction & PO Token Projects**
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp): Provides YouTube media extraction and download functionality.
+- [BgUtils](https://github.com/LuanRT/BgUtils): Provides tools and infrastructure related to YouTube PO token generation.
+- [BgUtils PO Token Provider](https://github.com/Brainicism/bgutil-ytdlp-pot-provider): Provides a PO Token provider used with yt-dlp.
+- [Node.js](https://nodejs.org/): Provides the JavaScript runtime required by related extraction components.
+- [ytdlnis-packages](https://github.com/deniscerri/ytdlnis-packages): Provides Android package releases used by the app's extraction runtime integration.
+- [QuickJS](https://github.com/bellard/quickjs): Provides a lightweight JavaScript engine.
+
+**3. Core Open-Source Projects & Libraries**
+- [Flutter & All Flutter Tools](https://flutter.dev/): Provides the cross-platform application development framework and their own tools.
+- [GetX](https://github.com/jonataslaw/getx): Provides state management, dependency injection and navigation utilities.
+- [just_audio](https://github.com/ryanheise/just_audio): Provides audio playback functionality.
+- [audio_service](https://github.com/ryanheise/audio_service): Provides background audio playback and media session integration.
+- [ExoPlayer](https://github.com/google/ExoPlayer): Original Android media playback project acknowledged by the just_audio license.
+- [Isar Community](https://github.com/isar-community/isar): Provides local database functionality.
+- [Hive](https://pub.dev/packages/hive): Provides lightweight local data storage.
+- [Dio](https://pub.dev/packages/dio): Provides HTTP networking and API communication.
+- [Google Fonts](https://fonts.google.com/): Provides access to open-source font families.
+- [Poppins](https://github.com/itfoundry/Poppins): Provides the Poppins font family.
+
+**4.Git-Based Dependencies & Upstream Projects**
+- [terminate_restart](https://github.com/anandnet/terminate_restart): Provides application termination and restart functionality.
+- [animated_side_bar](https://github.com/anandnet/animated_side_bar): Provides animated sidebar navigation components.
+- [youtube_explode_dart Fork](https://github.com/its-ashutosh-pathak/youtube_explode_dart): Provides the forked YouTube extraction library integrated into the project.
+- [youtube_explode_dart Upstream](https://github.com/Hexer10/youtube_explode_dart): Original upstream project for the YouTube extraction library.
+
+**5.UI Inspiration & Research References**
+- [ViMusic](https://github.com/vfsfitvnm/ViMusic): Served as a UI and design inspiration reference for the music application.
+- [ytmusicapi](https://github.com/sigma67/ytmusicapi): Provides a community-developed YouTube Music API reference for research and integration understanding.
+
+**6. Android Native Dependencies**
+- [AndroidX Core](https://developer.android.com/jetpack/androidx/releases/core): Provides backward-compatible Android platform components and APIs.
+- [Android Multidex](https://developer.android.com/build/multidex): Provides support for applications exceeding the Android DEX method limit.
+- [Apache Commons Compress](https://commons.apache.org/proper/commons-compress/): Provides archive compression and extraction utilities.
+
+**7. Existing Human Contributors**
+- [SquiralDot - IG](https://instagram.com/squiraldot): Project creator and developer of MuziiNap
+- [Ravi Varma - TG](https://telegram.me/InstaPrimeDev): App Development (InstaPrime Developer)
+- [Danish Moon - IG](https://instagram.com/danzy.30): Promotion and outreach
+- [InstaPrime](https://instaprimeofficial.com): App branding
+- [Abhii - IG](https://instagram.com/abhii.archieve): Creative Support
+
+---
