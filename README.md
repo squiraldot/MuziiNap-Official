@@ -123,13 +123,17 @@ Built for music lovers who believe that music isn't just something you listen to
 ## Showcase
 
 <p float="left">
-  <img src="" width="200" />
-  <img src="" width="200" />
-  <img src="" width="200" />
+  <img src="https://raw.githubusercontent.com/squiraldot/MuziiNap-Official/refs/heads/main/assets/home_screen.jpg" width="200" />
+  <img src="https://raw.githubusercontent.com/squiraldot/MuziiNap-Official/refs/heads/main/assets/player_screen.jpg" width="200" />
+  <img src="https://raw.githubusercontent.com/squiraldot/MuziiNap-Official/refs/heads/main/assets/player_screen_lyrics.jpg" width="200" />
 </p>
 <p float="left">
-  <img src="" width="200" />
-  <img src="" width="200" />
+  <img src="https://raw.githubusercontent.com/squiraldot/MuziiNap-Official/refs/heads/main/assets/lyrics_appearance.jpg" width="200" />
+  <img src="https://raw.githubusercontent.com/squiraldot/MuziiNap-Official/refs/heads/main/assets/in_app_and_youtube_playlists_screen.jpg" width="200" />
+  <img src="https://raw.githubusercontent.com/squiraldot/MuziiNap-Official/refs/heads/main/assets/advanced_dsp_equalizer.jpg" width="200" />
+</p>
+<p float="left">
+  <img src="https://raw.githubusercontent.com/squiraldot/MuziiNap-Official/refs/heads/main/assets/android_device_home_screen_lyrics.gif" alt="Android Device Home Screen Lyrics GIF" width="200" />
 </p>
 
 <h2><img src="https://cdn.simpleicons.org/quicktime/Blue" height="15"> Quick Tips!</h2>
