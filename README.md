@@ -191,10 +191,10 @@ are owned by the respective owners.
 - [Apache Commons Compress](https://commons.apache.org/proper/commons-compress/): Provides archive compression and extraction utilities.
 
 **7. Existing Human Contributors**
-- [SquiralDot - IG](https://instagram.com/squiraldot): Project creator and developer of MuziiNap
-- [Ravi Varma - TG](https://telegram.me/InstaPrimeDev): App Development (InstaPrime Developer)
-- [Danish Moon - IG](https://instagram.com/danzy.30): Promotion and outreach
-- [InstaPrime](https://instaprimeofficial.com): App branding
-- [Abhii - IG](https://instagram.com/abhii.archieve): Creative Support
+- <img src="https://cdn.simpleicons.org/quicktime/Blue" height="15"> [SquiralDot - IG](https://instagram.com/squiraldot): Project creator and developer of MuziiNap
+- <img src="https://cdn.simpleicons.org/quicktime/Blue" height="15"> [Ravi Varma - TG](https://telegram.me/InstaPrimeDev): App Development (InstaPrime Developer)
+- <img src="https://cdn.simpleicons.org/quicktime/Blue" height="15"> [Danish Moon - IG](https://instagram.com/danzy.30): Promotion and outreach
+- <img src="https://cdn.simpleicons.org/quicktime/Blue" height="15"> [InstaPrime](https://instaprimeofficial.com): App branding
+- <img src="https://cdn.simpleicons.org/quicktime/Blue" height="15"> [Abhii - IG](https://instagram.com/abhii.archieve): Creative Support
 
 ---
