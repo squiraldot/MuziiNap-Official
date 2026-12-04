@@ -144,7 +144,7 @@ Built for music lovers who believe that music isn't just something you listen to
 </p>
 <p align="center">
   <kbd>
-  <img src="https://raw.githubusercontent.com/squiraldot/MuziiNap-Official/refs/heads/main/assets/android_device_home_screen_lyrics.gif" alt="Android Device Home Screen Lyrics" width="500" />
+  <img src="https://raw.githubusercontent.com/squiraldot/MuziiNap-Official/refs/heads/main/assets/android_device_home_screen_lyrics.gif" alt="Android Device Home Screen Lyrics" width="500" /><br /><sub><b>Lyrics Widget</b></sub>
 </kbd>
 </p>
 
