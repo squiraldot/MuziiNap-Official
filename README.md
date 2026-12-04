@@ -40,13 +40,12 @@ A Long Description here of MuziiNap where we share all details of MuziiNap
 - **YouTube Links:** Open music directly from YouTube and YouTube Music links.
 
 ### Music Player
-- **Multiple Player Styles:** Enjoy Mini Player, Standard Player, Gesture Player and an expanded full-screen player.
-- **Playback Controls:** Play, pause, next, previous, seek, view playback progress, skip forward or backward, adjust volume and mute/unmute.
+- **Player Styles:** Enjoy Mini Player and Standard full-screen player.
+- **Playback Controls:** Play, pause, next, previous, seek, view playback progress, skip forward or backward.
 - **Player Gestures:** Use gestures and double-tap seeking to control playback.
 - **Now Playing:** View album artwork, song title, artist and album information with artwork-inspired player colors.
 - **Playback Modes:** Shuffle, repeat, repeat-one and queue playback.
 - **Background Playback:** Keep listening while using other apps, with media controls available through Android notifications.
-- **Playback Preferences:** Restore your previous listening session, skip silence and enable loudness normalization.
 
 ### Queue & Music Radio
 - **Queue Management:** Add songs to the queue, play next, remove tracks, clear the queue and rearrange upcoming songs.
