@@ -53,9 +53,9 @@ A Long Description here of MuziiNap where we share all details of MuziiNap
 - **Music Radio:** Discover related music with random radio, artist-based radio and automatically generated radio queues.
 
 ### Your Music Library
-- **Library Collection:** Access your songs, playlists, albums, artists, liked songs, recently played tracks and downloads in one place.
+- **Library Collection:** Access your songs, playlists, albums, artists, liked songs and downloads in one place.
 - **Bookmarks:** Save playlists, albums and artists to your library.
-- **Listening History:** Find your recently played music and keep track of your listening activity.
+- **Listening History:** Find your recently played music and keep track of your listening activity on Home-Screen.
 - **Liked Songs:** Save favourite tracks and manage your favourites.
 
 ### Playlists
@@ -69,23 +69,19 @@ A Long Description here of MuziiNap where we share all details of MuziiNap
 
 ### YouTube & Piped
 - **YouTube Music Account:** Sign in to access personalized music, listening history and your liked playlists.
-- **Multiple Accounts:** Connect and switch between supported YouTube accounts.
-- **Piped Account Support:** Connect a Piped account and manage its playlists.
 - **Playlist Sync:** Retrieve and synchronize supported playlists, add songs and bring playlists into your library.
 
 ### Downloads & Offline Listening
 - **Music Downloads:** Download individual songs or complete playlists, track progress and cancel downloads.
-- **Download Formats:** Choose from supported audio formats such as M4A and Opus.
-- **Custom Download Location:** Choose where downloaded music is stored.
+<!--- **Custom Download Location:** Choose where downloaded music is stored. -->
 - **Offline Music:** Play downloaded songs without an internet connection.
-- **Automatic Caching:** Cache music while listening for convenient playback.
 - **Download Management:** View, remove and manage downloaded songs and cached music.
 
 ### Lyrics
 - **Automatic Lyrics:** Find lyrics for the currently playing song.
 - **Synced Lyrics:** Follow synchronized lyrics as the song plays, with current-line highlighting.
 - **Lyrics Display:** View synchronized or plain lyrics.
-- **Lyrics Customization:** Adjust font, size, alignment and highlighting, with support for available Hindi and Gujarati fonts.
+- **Lyrics Customization:** Adjust font, size, alignment and highlighting, with support for available fonts.
 - **Import Lyrics:** Load lyrics from LRC and TXT files.
 - **Lyrics Sharing:** Create and export lyrics quote cards.
 - **Home-Screen Lyrics Widget:** See previous, current and next lyrics from your Android home screen.
@@ -107,7 +103,7 @@ A Long Description here of MuziiNap where we share all details of MuziiNap
 ### Backup & Data Transfer
 - **Playlist Transfer:** Import and export playlist files in supported formats.
 - **Equalizer Presets:** Import, export and share your EQ presets.
-- **App Backup & Restore:** Back up supported app data and restore it later, with available options for settings, playlists, account data and downloaded music.
+- **App Backup & Restore:** Back up saved all settings, playlists and login data and restore it later, with available options.
 
 ### Sleep Timer
 - **Sleep Timer:** Set a timer to stop playback, check the remaining time, add extra minutes or cancel it.
