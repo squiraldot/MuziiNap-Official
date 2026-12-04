@@ -1,4 +1,3 @@
-<img src="https://raw.githubusercontent.com/squiraldot/MuziiNap-Official/refs/heads/main/assets/file_000000003fb48208a13782d57c5617d7.png" alt="MuziiNap">
 <div align="center">
   
   <h1>MuziiNap<sup><img src="https://raw.githubusercontent.com/squiraldot/MuziiNap-Official/refs/heads/main/assets/muziinap_logo.png" height="20"></sup></h1>
@@ -22,7 +21,7 @@
 
 ___
 
-<br>
+<img src="https://raw.githubusercontent.com/squiraldot/MuziiNap-Official/refs/heads/main/assets/file_000000003fb48208a13782d57c5617d7.png" alt="MuziiNap">
 
 <h1><img src="https://raw.githubusercontent.com/squiraldot/MuziiNap-Official/refs/heads/main/assets/muziinap_logo.png" height="25"> MuziiNap</h1>
 MuziiNap is more than just a music player — it's a space where music meets your mood, personality, and everyday vibe.
